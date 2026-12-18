@@ -1,0 +1,88 @@
+{
+  "triangular": {
+    "full_support": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      46,
+      62,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "costs": {
+      "learned": {
+        "[4, 3, 2, 1]": 256
+      },
+      "local": {
+        "[4, 4, 4, 4]": 256
+      },
+      "equal": {
+        "[4, 4, 4, 4]": 256
+      },
+      "contrast": {
+        "[4, 3, 3, 3]": 256
+      },
+      "oracle": {
+        "[4, 3, 2, 1]": 256
+      },
+      "free": {
+        "[8, 8, 8, 8]": 256
+      }
+    },
+    "errors": {
+      "learned_wrong": 0,
+      "local_wrong": 0,
+      "equal_wrong": 0,
+      "contrast_wrong": 0,
+      "oracle_wrong": 0,
+      "free_wrong": 0
+    },
+    "stored_bytes": 168,
+    "ranks": {
+      "learned": 17,
+      "local": 20,
+      "equal": 20,
+      "contrast": 19,
+      "oracle": 17,
+      "free": 40
+    }
+  },
+  "risk": {
+    "5": {
+      "correct": 1,
+      "T_lessons": 0,
+      "recovered_after_full_feedback": 64,
+      "conflict": 62,
+      "wrong": 1
+    },
+    "6": {
+      "conflict": 7,
+      "recovered_after_full_feedback": 64,
+      "correct": 45,
+      "T_lessons": 43,
+      "wrong": 12
+    },
+    "7": {
+      "correct": 62,
+      "T_lessons": 62,
+      "recovered_after_full_feedback": 64,
+      "wrong": 2
+    },
+    "8": {
+      "correct": 64,
+      "T_lessons": 64,
+      "recovered_after_full_feedback": 64
+    },
+    "12": {
+      "wrong": 114,
+      "T_lessons": 769,
+      "recovered_after_full_feedback": 256,
+      "correct": 142
+    }
+  }
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "num": "01",
+    "title": "Which Histories Must a Continual Learner Distinguish?",
+    "stem": "01-finite-memory",
+    "first": 6,
+    "last": 8
+  },
+  {
+    "num": "02",
+    "title": "The Memory Cost of a Future Relation Across Two Sparse Graphs",
+    "stem": "02-relative-queries",
+    "first": 9,
+    "last": 12
+  },
+  {
+    "num": "03",
+    "title": "Eighteen Lessons, Fifty-Two Bits and a New Composition",
+    "stem": "03-constructive-transfer",
+    "first": 13,
+    "last": 15
+  },
+  {
+    "num": "04",
+    "title": "When a Shortcut Outlives Its Evidence",
+    "stem": "04-shared-structure",
+    "first": 16,
+    "last": 19
+  },
+  {
+    "num": "05",
+    "title": "Can a Newly Learned Role Teach the Next One?",
+    "stem": "05-relay",
+    "first": 20,
+    "last": 23
+  },
+  {
+    "num": "06",
+    "title": "Matched Predictions, Different Updates",
+    "stem": "06-transplant",
+    "first": 24,
+    "last": 26
+  },
+  {
+    "num": "07",
+    "title": "Why Recovering an Old Name Can Break a New Parse",
+    "stem": "07-output-competition",
+    "first": 27,
+    "last": 29
+  },
+  {
+    "num": "08",
+    "title": "Which Parts of an Old Example Matter for Replay?",
+    "stem": "08-generative-replay",
+    "first": 30,
+    "last": 32
+  },
+  {
+    "num": "09",
+    "title": "Does a Learned Adapter Merger Read the Previous Skills?",
+    "stem": "09-merging",
+    "first": 33,
+    "last": 36
+  },
+  {
+    "num": "10",
+    "title": "How Much of a Verified Self-Training Gain Survives Tuning the RL Baseline?",
+    "stem": "10-verification",
+    "first": 37,
+    "last": 40
+  },
+  {
+    "num": "11",
+    "title": "Can an Adapter Replace the Evidence for a Personal Memory?",
+    "stem": "11-conversation",
+    "first": 41,
+    "last": 43
+  },
+  {
+    "num": "12",
+    "title": "What Does a Change of Data Order Measure in Continual Pretraining?",
+    "stem": "12-order-effects",
+    "first": 44,
+    "last": 46
+  },
+  {
+    "num": "13",
+    "title": "A Large Gap to Mixed Training Can Survive Almost No Measured Forgetting",
+    "stem": "13-exposure",
+    "first": 47,
+    "last": 49
+  },
+  {
+    "num": "14",
+    "title": "When Better Retention Costs Too Much on the Latest Domain",
+    "stem": "14-retention",
+    "first": 50,
+    "last": 52
+  }
+]

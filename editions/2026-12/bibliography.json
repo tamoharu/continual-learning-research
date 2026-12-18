@@ -1,0 +1,266 @@
+{
+ "cl": [
+  "Knoblauch & Diethe",
+  "2026",
+  "Optimal continual learning, revisited: a machine-checked audit of Optimal Continual Learning has Perfect Memory and is NP-hard, and what it means in practice",
+  "https://arxiv.org/abs/2612.28835"
+ ],
+ "memory": [
+  "Chen et al.",
+  "2022",
+  "Memory Bounds for Continual Learning",
+  "https://arxiv.org/abs/2204.10830"
+ ],
+ "kost": [
+  "Kostina & Verdú",
+  "2011",
+  "Fixed-length lossy compression in the finite blocklength regime",
+  "https://arxiv.org/abs/1102.3944"
+ ],
+ "nayak": [
+  "Nayak",
+  "1999",
+  "Optimal lower bounds for quantum automata and random access codes",
+  "https://arxiv.org/abs/quant-ph/9904093"
+ ],
+ "spin": [
+  "Abbe & Boix",
+  "2018",
+  "An Information-Percolation Bound for Spin Synchronization on General Graphs",
+  "https://arxiv.org/abs/1806.03227"
+ ],
+ "pw": [
+  "Polyanskiy & Wu",
+  "2018",
+  "Application of information-percolation method to reconstruction problems on graphs",
+  "https://arxiv.org/abs/1806.04195"
+ ],
+ "block": [
+  "Wafula et al.",
+  "2023",
+  "Rate-Distortion Function of the Stochastic Block Model",
+  "https://arxiv.org/abs/2309.14464"
+ ],
+ "graph": [
+  "Delgosha & Anantharam",
+  "2018",
+  "Distributed Compression of Graphical Data",
+  "https://arxiv.org/abs/1802.07446"
+ ],
+ "rank": [
+  "Yao & Jafar",
+  "2022",
+  "On the Generic Capacity of K-User Symmetric Linear Computation Broadcast",
+  "https://arxiv.org/abs/2209.07602"
+ ],
+ "cao": [
+  "Cao et al.",
+  "2021",
+  "Provable Lifelong Learning of Representations",
+  "https://arxiv.org/abs/2110.14098"
+ ],
+ "comp": [
+  "Mendez & Eaton",
+  "2020",
+  "Lifelong Learning of Compositional Structures",
+  "https://arxiv.org/abs/2007.07732"
+ ],
+ "drift": [
+  "Hanneke et al.",
+  "2015",
+  "Learning with a Drifting Target Concept",
+  "https://arxiv.org/abs/1505.05215"
+ ],
+ "meta": [
+  "Laborieux et al.",
+  "2020",
+  "Synaptic Metaplasticity in Binarized Neural Networks",
+  "https://arxiv.org/abs/2003.03533"
+ ],
+ "plastic": [
+  "Lyle et al.",
+  "2023",
+  "Understanding plasticity in neural networks",
+  "https://arxiv.org/abs/2303.01486"
+ ],
+ "lamol": [
+  "Sun et al.",
+  "2019",
+  "LAMOL: LAnguage MOdeling for Lifelong Language Learning",
+  "https://arxiv.org/abs/1909.03329"
+ ],
+ "marek": [
+  "Marek et al.",
+  "2026",
+  "Forgetting in Language Models: Capacity, Optimization, and Self-Generated Replay",
+  "https://arxiv.org/abs/2605.26097"
+ ],
+ "lora": [
+  "Hu et al.",
+  "2021",
+  "LoRA: Low-Rank Adaptation of Large Language Models",
+  "https://arxiv.org/abs/2106.09685"
+ ],
+ "merge": [
+  "Jin et al.",
+  "2022",
+  "Dataless Knowledge Fusion by Merging Weights of Language Models",
+  "https://arxiv.org/abs/2212.09849"
+ ],
+ "rest": [
+  "Singh et al.",
+  "2023",
+  "Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models",
+  "https://arxiv.org/abs/2312.06585"
+ ],
+ "tan": [
+  "Tan",
+  "2026",
+  "Automating Formal Verification with Reinforcement Learning and Recursive Inference",
+  "https://arxiv.org/abs/2605.30914"
+ ],
+ "db": [
+  "Loughridge et al.",
+  "2024",
+  "DafnyBench: A Benchmark for Formal Software Verification",
+  "https://arxiv.org/abs/2406.08467"
+ ],
+ "pre": [
+  "Ibrahim et al.",
+  "2024",
+  "Simple and Scalable Strategies to Continually Pre-train Large Language Models",
+  "https://arxiv.org/abs/2403.08763"
+ ],
+ "warm": [
+  "Gupta et al.",
+  "2023",
+  "Continual Pre-Training of Large Language Models: How to (re)warm your model?",
+  "https://arxiv.org/abs/2308.04014"
+ ],
+ "lwf": [
+  "Li & Hoiem",
+  "2016",
+  "Learning without Forgetting",
+  "https://arxiv.org/abs/1606.09282"
+ ],
+ "sdft": [
+  "Shenfeld et al.",
+  "2026",
+  "Self-Distillation Enables Continual Learning",
+  "https://arxiv.org/abs/2601.19897"
+ ],
+ "locomo": [
+  "Maharana et al.",
+  "2024",
+  "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+  "https://aclanthology.org/2024.acl-long.747/"
+ ],
+ "top": [
+  "Chen et al.",
+  "2020",
+  "Low-Resource Domain Adaptation for Compositional Task-Oriented Semantic Parsing",
+  "https://aclanthology.org/2020.emnlp-main.413/"
+ ],
+ "slot": [
+  "Shen et al.",
+  "2019",
+  "A Progressive Model to Enable Continual Learning for Semantic Slot Filling",
+  "https://aclanthology.org/D19-1126/"
+ ],
+ "total": [
+  "Li et al.",
+  "2021",
+  "Total Recall: a Customized Continual Learning Method for Neural Semantic Parsers",
+  "https://aclanthology.org/2021.emnlp-main.310/"
+ ],
+ "pcll": [
+  "Zhao et al.",
+  "2022",
+  "Prompt Conditioned VAE: Enhancing Generative Replay for Lifelong Learning in Task-Oriented Dialogue",
+  "https://aclanthology.org/2022.emnlp-main.766/"
+ ],
+ "lkd": [
+  "Chuang et al.",
+  "2020",
+  "Lifelong Language Knowledge Distillation",
+  "https://aclanthology.org/2020.emnlp-main.233/"
+ ],
+ "balcan": [
+  "Balcan et al.",
+  "2015",
+  "Efficient Representations for Lifelong Learning and Autoencoding",
+  "https://proceedings.mlr.press/v40/Balcan15"
+ ],
+ "trip": [
+  "Tripuraneni et al.",
+  "2021",
+  "Provable Meta-Learning of Linear Representations",
+  "https://proceedings.mlr.press/v139/tripuraneni21a.html"
+ ],
+ "select": [
+  "Moroshko & Crammer",
+  "2014",
+  "Selective Sampling with Drift",
+  "https://proceedings.mlr.press/v33/moroshko14.html"
+ ],
+ "sw": [
+  "Sun & Woodruff",
+  "2015",
+  "Tight Bounds for Graph Problems in Insertion Streams",
+  "https://www.cs.princeton.edu/~hy2/teaching/fall21-cos597J/files/cos597J-papers/sw15.pdf"
+ ],
+ "er": [
+  "Frieze & Karoński",
+  "2016",
+  "Introduction to Random Graphs, Chapter 2",
+  "https://www.math.cmu.edu/users/af1p/Teaching/RandomGraphs/Undergraduate/BOOK.pdf"
+ ],
+ "ham": [
+  "Hall",
+  "",
+  "Notes on Coding Theory, Introduction",
+  "https://users.math.msu.edu/users/halljo/classes/codenotes/intro.pdf"
+ ],
+ "fsm": [
+  "Erickson",
+  "",
+  "Models of Computation, Lecture 3. Finite-State Machines",
+  "https://courses.grainger.illinois.edu/cs374al1/sp2025/notes/models/03-automata.pdf"
+ ],
+ "bart": [
+  "Lewis et al.",
+  "2020",
+  "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",
+  "https://aclanthology.org/2020.acl-main.703/"
+ ],
+ "pythia": [
+  "Biderman et al.",
+  "2023",
+  "Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling",
+  "https://arxiv.org/abs/2304.01373"
+ ],
+ "qwen": [
+  "Yang et al.",
+  "2025",
+  "Qwen3 Technical Report",
+  "https://arxiv.org/abs/2505.09388"
+ ],
+ "gla": [
+  "Yang et al.",
+  "2023",
+  "Gated Linear Attention Transformers with Hardware-Efficient Training",
+  "https://arxiv.org/abs/2312.06635"
+ ],
+ "deltanet": [
+  "Yang et al.",
+  "2024",
+  "Parallelizing Linear Transformers with the Delta Rule over Sequence Length",
+  "https://arxiv.org/abs/2406.06484"
+ ],
+ "mamba": [
+  "Gu & Dao",
+  "2023",
+  "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "https://arxiv.org/abs/2312.00752"
+ ]
+}

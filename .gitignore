@@ -1,0 +1,10 @@
+.venv/
+.lake/
+__pycache__/
+*.pyc
+.env*
+*.pt
+*.safetensors
+*.ckpt
+.DS_Store
+editions/*/Continual-Learning-Archive.zip

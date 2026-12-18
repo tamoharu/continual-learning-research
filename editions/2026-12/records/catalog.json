@@ -1,0 +1,276 @@
+[
+  {
+    "jp": "どの履歴を区別すれば、未来の質問に答えられるか",
+    "kind": "有限状態の定理と全数検査",
+    "result": "同じ4ビットの情報を残しても、古い質問への正答率は78.57%と87.50%に分かれる。後者は最適なのに、10問すべてに答えられる履歴は12.5%しかない。",
+    "decision": "必要な記憶量を論じる前に、個々の質問と履歴全体のどちらを守りたいのかを定める。",
+    "paths": [
+      "research_notes/finite_cl/README.md",
+      "research_notes/finite_cl/check.py",
+      "research_notes/finite_cl/FiniteCL.lean",
+      "lifelong/docs/theory/information.md"
+    ]
+  },
+  {
+    "jp": "後から届く関係を使うには何ビット必要か",
+    "kind": "確率模型の上界・下界",
+    "result": "有限群の相対値を二つの疎グラフで観測する。第1期の平均次数が正で1以下、合計が1を超えるとき、全観測による改善の一定割合を得る境界記憶は Θ(n log n) ビットになる。",
+    "decision": "正解そのものの短さと、観測した証拠から未来の推論に残せる記述の短さを分けた。",
+    "paths": [
+      "lifelong/docs/graph_bits.md",
+      "lifelong/docs/percolation.md",
+      "lifelong/docs/theory/memory_lean.md",
+      "lifelong/formal/ContinualLearning/Memory.lean",
+      "lifelong/formal/ContinualLearning/Types.lean",
+      "lifelong/formal/Audit.lean",
+      "lifelong/formal/lean-toolchain",
+      "lifelong/formal/lake-manifest.json",
+      "lifelong/formal/ContinualLearning/Binary.lean",
+      "lifelong/formal/ContinualLearning/Bound.lean",
+      "lifelong/formal/ContinualLearning/Capacity.lean",
+      "lifelong/formal/ContinualLearning/Colours.lean",
+      "lifelong/formal/ContinualLearning/CongruenceList.lean",
+      "lifelong/formal/ContinualLearning/CorrectionPermutation.lean",
+      "lifelong/formal/ContinualLearning/Counting.lean",
+      "lifelong/formal/ContinualLearning/Entropy.lean",
+      "lifelong/formal/ContinualLearning/Exchange.lean",
+      "lifelong/formal/ContinualLearning/FixedPoint.lean",
+      "lifelong/formal/ContinualLearning/FullCode.lean",
+      "lifelong/formal/ContinualLearning/Gauge.lean",
+      "lifelong/formal/ContinualLearning/Giant.lean",
+      "lifelong/formal/ContinualLearning/GiantLinks.lean",
+      "lifelong/formal/ContinualLearning/GiantTilts.lean",
+      "lifelong/formal/ContinualLearning/Graph.lean",
+      "lifelong/formal/ContinualLearning/History.lean",
+      "lifelong/formal/ContinualLearning/JensenRows.lean",
+      "lifelong/formal/ContinualLearning/LinkLimit.lean",
+      "lifelong/formal/ContinualLearning/LipschitzIntervals.lean",
+      "lifelong/formal/ContinualLearning/Maps.lean",
+      "lifelong/formal/ContinualLearning/MaskCapacity.lean",
+      "lifelong/formal/ContinualLearning/Multinomial.lean",
+      "lifelong/formal/ContinualLearning/Names.lean",
+      "lifelong/formal/ContinualLearning/OverrideTree.lean",
+      "lifelong/formal/ContinualLearning/PairedAccuracy.lean",
+      "lifelong/formal/ContinualLearning/Partition.lean",
+      "lifelong/formal/ContinualLearning/Prediction.lean",
+      "lifelong/formal/ContinualLearning/PredictionAchieve.lean",
+      "lifelong/formal/ContinualLearning/PredictionCode.lean",
+      "lifelong/formal/ContinualLearning/PredictionEntropy.lean",
+      "lifelong/formal/ContinualLearning/PredictionPairs.lean",
+      "lifelong/formal/ContinualLearning/PredictionUnion.lean",
+      "lifelong/formal/ContinualLearning/RandomGraph.lean",
+      "lifelong/formal/ContinualLearning/RandomGraphBridge.lean",
+      "lifelong/formal/ContinualLearning/RandomGraphLimit.lean",
+      "lifelong/formal/ContinualLearning/RandomGraphPairs.lean",
+      "lifelong/formal/ContinualLearning/RandomGraphRate.lean",
+      "lifelong/formal/ContinualLearning/RandomGraphUpper.lean",
+      "lifelong/formal/ContinualLearning/Real.lean",
+      "lifelong/formal/ContinualLearning/Replicas.lean",
+      "lifelong/formal/ContinualLearning/Roots.lean",
+      "lifelong/formal/ContinualLearning/SharedPerturbation.lean",
+      "lifelong/formal/ContinualLearning/Sparse.lean",
+      "lifelong/formal/ContinualLearning/Stabilizer.lean",
+      "lifelong/formal/ContinualLearning/StreamingBits.lean",
+      "lifelong/formal/ContinualLearning/Task.lean",
+      "lifelong/formal/ContinualLearning/Threshold.lean",
+      "lifelong/formal/ContinualLearning/TwoStageExcess.lean",
+      "lifelong/formal/ContinualLearning/TwoUses.lean",
+      "lifelong/formal/ContinualLearning/Unseen.lean",
+      "lifelong/formal/ContinualLearning/Update.lean",
+      "lifelong/formal/ContinualLearning.lean",
+      "lifelong/formal/lakefile.toml"
+    ]
+  },
+  {
+    "jp": "18件の教示から初見の合成を解く",
+    "kind": "構成法・必要十分性",
+    "result": "教示順と共有関係が既知なら、五つの操作を52ビットで保持できる。同じ目標を学ぶのに必要な追加教示は、既習の独立な列が増えると4、3、2、1件に減る。",
+    "decision": "同じ数値でも共有の保証を外すと毎回4件必要になる。次の問いは、その保証を経験から得られるかである。",
+    "paths": [
+      "research_notes/finite_cl/construction/README.md",
+      "research_notes/finite_cl/construction/PLAN.md",
+      "research_notes/finite_cl/construction/check.py",
+      "research_notes/finite_cl/construction/fixed.py",
+      "research_notes/finite_cl/construction/model.py",
+      "research_notes/finite_cl/construction/channel.py"
+    ]
+  },
+  {
+    "jp": "共有関係を発見した後、いつ疑うべきか",
+    "kind": "合成環境・変化の監査・字幕",
+    "result": "共有関係を匿名の応答から推定した。途中で関係を変えると、1件ずつ確認して全64系列の変化を検出しても、4,096個体中18個体に誤答が残った。確認込みの教示節約は6.07%。",
+    "decision": "変化の検出、過去の誤りの修復、教示費用を別に記録する。実字幕の対応発見は別実装である。",
+    "paths": [
+      "research_notes/finite_cl/discovery/README.md",
+      "research_notes/finite_cl/discovery/PLAN.md",
+      "research_notes/finite_cl/discovery/active.json",
+      "research_notes/finite_cl/discovery/finite.json",
+      "research_notes/finite_cl/discovery/shift.json",
+      "research_notes/finite_cl/discovery/regimes.json",
+      "research_notes/finite_cl/discovery/captions.json",
+      "research_notes/finite_cl/discovery/space.py",
+      "research_notes/finite_cl/discovery/verify.sh",
+      "research_notes/finite_cl/discovery/active.py",
+      "research_notes/finite_cl/discovery/finite.py",
+      "research_notes/finite_cl/discovery/regimes.py",
+      "research_notes/finite_cl/discovery/shift.py",
+      "research_notes/finite_cl/discovery/captions.py",
+      "research_notes/finite_cl/discovery/relations.py"
+    ]
+  },
+  {
+    "jp": "いま習った役割は、次の役割の教師になれるか",
+    "kind": "実発話・学習時の介入",
+    "result": "役割名と語句の対応を伏せたTOPv2で、中間の役割を次の学習時に使えると、最終位置の正答率は44.74%から76.70%に上がった。全文一致は4.71%から10.68%にとどまる。",
+    "decision": "学習時の二段の転移は見える。五段に延ばすと直前の教師は効くが、起点の影響は不確かで、共起だけの対照も強かった。",
+    "paths": [
+      "growth/docs/relay_chain.md",
+      "growth/docs/ground.md",
+      "growth/docs/ground_time.md",
+      "growth/src/relaychain.py",
+      "growth/results/relaychain.json",
+      "development/chain/results.md",
+      "development/chain/opportunity.md",
+      "development/chain/breadth.md"
+    ]
+  },
+  {
+    "jp": "現在の予測が同じでも、次の更新は変わるか",
+    "kind": "線形・二次問題と非線形の対照",
+    "result": "予測に表れない状態を入れ替えると、線形問題で保護される旧制約が移植元に切り替わった。二次問題では両方向で移植元を優先した割合が99.62%に達した。",
+    "decision": "独立に求めた解の集約でも近い成績が出る。ReLUでは同時点の別状態で利得の多くを回復でき、機構固有の説明には限界がある。",
+    "paths": [
+      "h3/README.md",
+      "h3/PLAN.md",
+      "h3/twins.json",
+      "h3/summary.json",
+      "h3/relu.json",
+      "recompression/meta/docs/m1.md",
+      "recompression/meta/results/m1_frozen.json"
+    ]
+  },
+  {
+    "jp": "以前の名前を復元すると、なぜ新しい解析を壊すのか",
+    "kind": "出力層と内部表現の交換",
+    "result": "旧役割の二択正答率は67.97%のままでも、正解から誤答、誤答から正解が各144件あった。旧名を救う変更では、正しかった新しい出力に旧名が割り込んだ。",
+    "decision": "復元できた旧失敗は96件中80件。別の対照で数えた新しい失敗480件の元発話は18件だけで、独立な480例として扱えない。",
+    "paths": [
+      "recompression/theta_readout/results.md",
+      "recompression/theta_readout/README.md",
+      "recompression/theta_readout/method.md",
+      "recompression/theta_readout/confirm.json",
+      "recompression/theta_readout/paired1.json",
+      "recompression/theta_readout/transplant1.json",
+      "recompression/theta_readout/subset.json",
+      "recompression/theta_readout/probe1.json"
+    ]
+  },
+  {
+    "jp": "再生に必要なのは名前、入力、それとも正解か",
+    "kind": "生成リプレイの分解",
+    "result": "9技能を学ぶ4系列で、名前も入力も生成する条件は最終完全一致67.2%。逐次学習から参照リプレイまでの差の86.0%を回復した。256例の回復率98%は別の参照値を使う。",
+    "decision": "逐語一致を除く比較は、名前を与えた探索2系列で実施済み。名前も生成する主評価への一般化には留保がある。",
+    "paths": [
+      "../jointeq/docs/track_J1.md",
+      "../jointeq/meta_cl/runs/je-j1-01/report_test.json",
+      "../jointeq/meta_cl/runs/je-j1-01/report_val.json",
+      "../jointeq/meta_cl/src/je_j1_pseudo.py",
+      "../meta_cl/docs/phase4_llm_skills.md"
+    ]
+  },
+  {
+    "jp": "学習した統合器は、過去の技能を読んでいるか",
+    "kind": "アダプター統合・特徴の除去",
+    "result": "最初の学習型統合器は難しい2条件で回帰統合を10.5〜11.8ポイント上回った。しかし回帰解を一律1.3倍にすると、両条件で順位が逆転した。",
+    "decision": "次版でも特徴を隠した定数補正と成績が近い。長い系列の結果は選択用に限られ、過去の状態に応じた補正の価値は確定しない。",
+    "paths": [
+      "../meta_cl/docs/phase4b_consolidation.md",
+      "../meta_cl/docs/phase4_llm_skills.md",
+      "../meta_cl/src/phase4b_amort.py",
+      "../meta_cl/src/phase4b_consolidation.py"
+    ]
+  },
+  {
+    "jp": "検証済みの解を学ぶ利得は、比較相手の調整後に残るか",
+    "kind": "プログラム検証・3シード",
+    "result": "Dafnyの120課題で、補助付き探索からの教師あり学習の優位は20.2ポイント。強化学習の学習率を4倍にすると8.1ポイントに縮んだ。Verilogでは当初対照を1.9ポイント下回った。",
+    "decision": "探索・修復・検証を含む方式全体の比較として残す。訓練時の支援と、推論時に単独で解けるかを区別した。",
+    "paths": [
+      "../continual_hw/docs/final_4domain_synthesis_20261206.md",
+      "../continual_hw/docs/p3_dafny_lr_ceiling_20261206.md",
+      "../continual_hw/docs/p3_3seed_confirm_20261206.md",
+      "../continual_hw/docs/p2_dafny_controls_20261205.md",
+      "../continual_hw/docs/dose_response_analysis_20261206.md",
+      "../continual_hw/config/p2_dafny_4arm.json",
+      "../continual_hw/runs/p3_dlr_20261206/summary_lr_ceiling.json"
+    ]
+  },
+  {
+    "jp": "対話の記憶を重みに移すと、根拠文を置き換えられるか",
+    "kind": "LoCoMo・質問ごとの再集計",
+    "result": "未知の質問56問で、学習なしは9問、検証で選んだ追加SFTは21問、根拠文ありは48問正解。差の27問中26問が単一根拠の質問に集中した。",
+    "decision": "追加SFTと蒸留の正解は各21問でも共通は17問。関係の混同と列挙不足を分けた。1シード・単一の自動採点者による結果である。",
+    "paths": [
+      "results/sdft_oracle/REPORT.md",
+      "results/sdft_oracle/selection.json",
+      "results/sdft_oracle/semantic/item_scores.csv",
+      "results/sdft_oracle/semantic/summary.csv",
+      "results/sdft_oracle/semantic/oracle_comparisons.csv",
+      "results/sdft_oracle/semantic/method_comparisons.csv",
+      "results/sdft_oracle/learning_diagnostics.json",
+      "configs/sdft/oracle.json",
+      "sdft/training.py",
+      "sdft/prompts.py"
+    ]
+  },
+  {
+    "jp": "文書を読む順番の効果をどう測るか",
+    "kind": "3構造と事前学習済みモデル",
+    "result": "同じ入力を一度ずつ読む小型3構造で、逐次学習の平均損失は混合より0.368〜0.412高い。逆順でも差は残った。一方、公開問題の正答率は偶然水準に近かった。",
+    "decision": "Pythia-1Bに移すと、ARC-Easyの正解数は1問差でも正誤が23問で入れ替わった。正味の差と個別の変化を併記する。",
+    "paths": [
+      "pretrain/PLAN.md",
+      "pretrain/README.md",
+      "pretrain/RESULTS.md",
+      "pretrain/scores.csv",
+      "pretrain/metrics.json",
+      "pretrain/models.md",
+      "pretrain/verify.json",
+      "pretrain/scale/README.md",
+      "pretrain/scale/RESULTS.md",
+      "pretrain/scale/scores.csv",
+      "pretrain/scale/interpolation.csv"
+    ]
+  },
+  {
+    "jp": "混合学習との差のうち、どこまでが忘却か",
+    "kind": "約13億パラメータ・提示時期の介入",
+    "result": "ニュースの最終損失の差は約0.175だが、学習直後からの悪化は約0.0025。各分野の異なる部分を4巡に分けて提示すると、平均損失の差は約74%縮んだ。",
+    "decision": "長い条件はTransformerの1シード。4巡は結果を見て加えた探索であり、未来のデータがまだ届かない運用にはそのまま使えない。",
+    "paths": [
+      "pretrain/flex/PLAN.md",
+      "pretrain/flex/README.md",
+      "pretrain/flex/RESULTS.md",
+      "pretrain/flex/scores.csv",
+      "pretrain/flex/transformer_32768.json",
+      "pretrain/flex/check_order.py",
+      "pretrain/flex/corpus.json"
+    ]
+  },
+  {
+    "jp": "旧分野を守るために、最新分野をどこまで犠牲にしたか",
+    "kind": "8分野・スクラッチ学習",
+    "result": "2,320万パラメータのモデルで、蒸留は先行専門3分野の忘却を1.472から0.658に減らした。最後の判例の損失悪化は平均0.087で、2回とも許容幅0.05を超えた。",
+    "decision": "条件を両方満たしたのは過去の原文を使うリプレイ。現在のデータを同量だけ反復しても改善せず、原文なしという目標は残った。",
+    "paths": [
+      "pretrain/baseline/PLAN.md",
+      "pretrain/baseline/README.md",
+      "pretrain/baseline/RESULTS.md",
+      "pretrain/baseline/scores.csv",
+      "pretrain/baseline/stages.csv",
+      "pretrain/domains/DATASET.md",
+      "pretrain/baseline/train.py",
+      "pretrain/baseline/assessment.py"
+    ]
+  }
+]

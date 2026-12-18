@@ -1,0 +1,85 @@
+{
+  "metrics": {
+    "static_all": {
+      "count": 2048,
+      "lessons": 2048,
+      "errors": 2014,
+      "one_and_correct": 34
+    },
+    "static_early": {
+      "count": 1280,
+      "lessons": 1280,
+      "errors": 1260,
+      "one_and_correct": 20
+    },
+    "pool_all": {
+      "count": 2048,
+      "lessons": 5991,
+      "errors": 86,
+      "one_and_correct": 0
+    },
+    "pool_early": {
+      "count": 1280,
+      "lessons": 3687,
+      "errors": 86,
+      "one_and_correct": 0
+    },
+    "local_all": {
+      "count": 2048,
+      "lessons": 8192,
+      "errors": 0,
+      "one_and_correct": 0
+    },
+    "local_early": {
+      "count": 1280,
+      "lessons": 5120,
+      "errors": 0,
+      "one_and_correct": 0
+    },
+    "split_all": {
+      "count": 2048,
+      "lessons": 3866,
+      "errors": 64,
+      "one_and_correct": 1378
+    },
+    "split_early": {
+      "count": 1280,
+      "lessons": 3098,
+      "errors": 64,
+      "one_and_correct": 610
+    },
+    "static_late": {
+      "count": 768,
+      "lessons": 768,
+      "errors": 754,
+      "one_and_correct": 14
+    },
+    "pool_late": {
+      "count": 768,
+      "lessons": 2304,
+      "errors": 0,
+      "one_and_correct": 0
+    },
+    "local_late": {
+      "count": 768,
+      "lessons": 3072,
+      "errors": 0,
+      "one_and_correct": 0
+    },
+    "split_late": {
+      "count": 768,
+      "lessons": 768,
+      "errors": 0,
+      "one_and_correct": 768
+    }
+  },
+  "segment_counts": {
+    "2": 64
+  },
+  "cut_after": {
+    "12": 64
+  },
+  "archive_bytes_pool_split": {
+    "(415, 463)": 64
+  }
+}

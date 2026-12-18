@@ -1,0 +1,30 @@
+{
+  "local": {
+    "post_lessons": 81920,
+    "counts_20": 4096,
+    "post_instances": 4096,
+    "initial_lessons": 30720,
+    "all_lessons": 112640
+  },
+  "trust": {
+    "post_lessons": 69632,
+    "counts_17": 4096,
+    "post_instances": 4096,
+    "wrong_last32": 2006,
+    "any_bad_composition": 2006,
+    "initial_lessons": 30720,
+    "all_lessons": 100352
+  },
+  "audit": {
+    "post_lessons": 75082,
+    "counts_18": 3419,
+    "counts_20": 677,
+    "alarms": 64,
+    "restarts": 64,
+    "post_instances": 4096,
+    "wrong_last32": 18,
+    "any_bad_composition": 18,
+    "initial_lessons": 30720,
+    "all_lessons": 105802
+  }
+}

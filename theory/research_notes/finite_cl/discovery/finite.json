@@ -1,0 +1,214 @@
+{
+  "copy": {
+    "full_support": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      29,
+      58,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "costs": {
+      "learned": {
+        "[4, 3, 2, 1]": 256
+      },
+      "local": {
+        "[4, 4, 4, 4]": 256
+      },
+      "equal": {
+        "[4, 4, 4, 4]": 256
+      },
+      "contrast": {
+        "[4, 3, 2, 1]": 256
+      },
+      "oracle": {
+        "[4, 3, 2, 1]": 256
+      },
+      "free": {
+        "[8, 8, 8, 8]": 256
+      }
+    },
+    "errors": {
+      "learned_wrong": 0,
+      "local_wrong": 0,
+      "equal_wrong": 0,
+      "contrast_wrong": 0,
+      "oracle_wrong": 0,
+      "free_wrong": 0
+    },
+    "stored_bytes": 168,
+    "ranks": {
+      "learned": 17,
+      "local": 20,
+      "equal": 20,
+      "contrast": 17,
+      "oracle": 17,
+      "free": 40
+    }
+  },
+  "mix": {
+    "full_support": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      34,
+      62,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "costs": {
+      "learned": {
+        "[4, 3, 2, 1]": 256
+      },
+      "local": {
+        "[4, 4, 4, 4]": 256
+      },
+      "equal": {
+        "[4, 4, 4, 4]": 256
+      },
+      "contrast": {
+        "[4, 3, 2, 1]": 256
+      },
+      "oracle": {
+        "[4, 3, 2, 1]": 256
+      },
+      "free": {
+        "[8, 8, 8, 8]": 256
+      }
+    },
+    "errors": {
+      "learned_wrong": 0,
+      "local_wrong": 0,
+      "equal_wrong": 0,
+      "contrast_wrong": 0,
+      "oracle_wrong": 0,
+      "free_wrong": 0
+    },
+    "stored_bytes": 168,
+    "ranks": {
+      "learned": 17,
+      "local": 20,
+      "equal": 20,
+      "contrast": 17,
+      "oracle": 17,
+      "free": 40
+    }
+  },
+  "independent": {
+    "full_support": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      60,
+      63,
+      64,
+      64,
+      64
+    ],
+    "costs": {
+      "learned": {
+        "[4, 4, 4, 4]": 256
+      },
+      "local": {
+        "[4, 4, 4, 4]": 256
+      },
+      "equal": {
+        "[4, 4, 4, 4]": 256
+      },
+      "contrast": {
+        "[4, 4, 4, 4]": 256
+      },
+      "oracle": {
+        "[4, 4, 4, 4]": 256
+      },
+      "free": {
+        "[8, 8, 8, 8]": 256
+      }
+    },
+    "errors": {
+      "learned_wrong": 0,
+      "local_wrong": 0,
+      "equal_wrong": 0,
+      "contrast_wrong": 0,
+      "oracle_wrong": 0,
+      "free_wrong": 0
+    },
+    "stored_bytes": 196,
+    "ranks": {
+      "learned": 20,
+      "local": 20,
+      "equal": 20,
+      "contrast": 20,
+      "oracle": 20,
+      "free": 40
+    }
+  },
+  "vary": {
+    "full_support": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      58,
+      63,
+      64,
+      64,
+      64
+    ],
+    "costs": {
+      "learned": {
+        "[4, 4, 4, 4]": 256
+      },
+      "local": {
+        "[4, 4, 4, 4]": 256
+      },
+      "equal": {
+        "[4, 4, 4, 4]": 256
+      },
+      "contrast": {
+        "[4, 4, 4, 4]": 256
+      },
+      "oracle": {
+        "[4, 4, 4, 4]": 256
+      },
+      "free": {
+        "[8, 8, 8, 8]": 256
+      }
+    },
+    "errors": {
+      "learned_wrong": 0,
+      "local_wrong": 0,
+      "equal_wrong": 0,
+      "contrast_wrong": 0,
+      "oracle_wrong": 0,
+      "free_wrong": 0
+    },
+    "stored_bytes": 196,
+    "ranks": {
+      "learned": 20,
+      "local": 20,
+      "equal": 20,
+      "contrast": 20,
+      "oracle": 20,
+      "free": 40
+    }
+  }
+}
